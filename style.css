@@ -169,6 +169,14 @@ td:nth-child(2) { color: #fff; white-space: nowrap; }
 td:nth-child(3) { color: var(--muted); }
 tbody tr:hover td { background: var(--surface); }
 
+/* ---------- students ---------- */
+#students > h3 { color: var(--c); margin-bottom: .5rem; }
+.topics { margin: .4rem 0 1.4rem; padding-left: 0; list-style: none; }
+.topics li { margin: .25rem 0; padding-left: 1.4rem; position: relative; }
+.topics li::before { content: ">"; position: absolute; left: 0; color: var(--c); font-family: var(--mono); }
+.who { margin-bottom: 1.2rem; }
+.cta { padding: .9rem 1.1rem; border-radius: 10px; background: var(--surface); border: 1px dashed var(--c); margin: 0; }
+
 @media (max-width: 680px) {
   .news li { grid-template-columns: 1fr; gap: 0; }
   .hero { grid-template-columns: 1fr; gap: 1.25rem; padding-top: 2rem; }
