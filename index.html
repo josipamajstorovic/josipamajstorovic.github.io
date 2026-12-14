@@ -4,21 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Josipa Majstorović</title>
-<meta name="description" content="Josipa Majstorović – geophysicist, Assistant Professor at the Department of Physics, University of Osijek. Global and planetary seismology, gravitational waves, machine learning.">
+<meta name="description" content="Josipa Majstorović – geophysicist and seismologist, Assistant Professor at the Department of Physics, University of Osijek. Planetary seismology, gravitational-wave physics, machine learning.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Droid+Sans:400,700|Droid+Sans+Mono&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="top">
   <nav>
-    <a class="brand" href="#">J. Majstorović</a>
+    <a class="brand" href="#">josipa@physics<span class="sign">:</span><span class="path">~</span><span class="sign">$</span></a>
     <div class="links">
       <a href="#research">Research</a>
       <a href="#projects">Projects</a>
       <a href="#publications">Publications</a>
       <a href="#talks">Talks</a>
-      <a href="#codes">Codes</a>
       <a href="#teaching">Teaching</a>
+      <a href="#supervision">Supervision</a>
+      <a href="#service">Service</a>
       <a href="#cv">CV</a>
     </div>
   </nav>
@@ -26,19 +30,20 @@
 
 <main>
 
+<img class="banner" src="images/normal-mode-art.webp" alt="Normal-mode art">
+
 <section class="hero">
-  <div class="photo">
-    <!-- To add a photo: put photo.jpg in this folder and replace the span below with
-         <img src="photo.jpg" alt="Josipa Majstorović"> -->
-    <span>JM</span>
-  </div>
+  <div class="photo"><img src="images/photo.jpg" alt="Josipa Majstorović"></div>
   <div>
     <h1>Josipa Majstorović</h1>
     <p class="role">Assistant Professor · Department of Physics<br>Josip Juraj Strossmayer University of Osijek, Croatia</p>
-    <p>I am a geophysicist working at the intersection of global and planetary seismology, physics and data science. I study how the Earth and the Moon vibrate and respond to internal and external forces, with the goal of constraining their interior structure. My work spans normal-mode seismology, machine-learning detection of earthquakes and moonquakes, deep moonquake activity and tidal triggering, and the theory of planets as resonant gravitational-wave detectors.</p>
-    <p class="contact">
-      <a href="mailto:jmajstorovic@fizika.unios.hr">jmajstorovic@fizika.unios.hr</a>
-    </p>
+    <p>Geophysicist and seismologist working at the intersection of planetary seismology, gravitational-wave physics and machine learning. My research covers the seismic response of planetary bodies to gravitational waves, both in theory and as a means of detection; the detection and characterisation of deep moonquakes, including their tidal triggering, using Apollo and Farside Seismic Suite data; interpretable deep learning for earthquake and moonquake detection from single-station waveforms; and the measurement of Earth's normal-mode eigenfrequencies, Q-factors and structure coefficients.</p>
+    <p>I am an active member of the Laser Interferometer Lunar Antenna (LILA) collaboration and of the LunarQuakeService, which prepares seismological software for the Farside Seismic Suite and future lunar missions.</p>
+    <ul class="contact">
+      <li><span class="k">mail</span><a href="mailto:jmajstorovic@fizika.unios.hr">jmajstorovic@fizika.unios.hr</a></li>
+      <li><span class="k">tel</span><a href="tel:+38531232710">+385 31 232 710</a></li>
+      <li><span class="k">office</span>Department of Physics, Trg Ljudevita Gaja 6, 31000 Osijek, Croatia</li>
+    </ul>
     <p class="profiles">
       <a href="https://scholar.google.com/citations?user=YChRcHkAAAAJ&amp;hl=en">Google Scholar</a>
       <a href="https://orcid.org/0000-0002-2116-1247">ORCID</a>
@@ -49,24 +54,34 @@
   </div>
 </section>
 
+<div class="news">
+  <h3 class="newsh">news</h3>
+  <ul>
+    <li><span class="date">Dec 2026</span><span>Received the <b>LILA – Katsanevas Award to Early Career Scientist</b> for research on lunar gravitational-wave science, at the International LILA Meeting in Pisa, Italy.</span></li>
+    <li><span class="date">Dec 2026</span><span>Invited talk at the International LILA Meeting, Pisa: <i>The Moon as a resonant gravitational-wave detector: lunar transfer functions and their applications</i>.</span></li>
+    <li><span class="date">2026</span><span>Short-Term Scientific Mission grant (COST Action FuSe) at the Department of Geoscience, Padova: <i>Detectability of compact dark matter objects using global geophysical arrays</i>.</span></li>
+    <li><span class="date">2025 – now</span><span>Co-leading Working Group 2 (Planetary and Stellar Physics) of COST Action CA24101 FuSe.</span></li>
+  </ul>
+</div>
+
 <section id="research">
   <h2>Research</h2>
   <div class="grid">
     <article>
-      <h3>Long-period seismology</h3>
-      <p>After large earthquakes the whole Earth rings like a bell. These free oscillations (normal modes) carry information about the planet's deep interior, but extracting them from noisy records is a challenge in itself.</p>
+      <h3>Normal modes &amp; long-period seismology</h3>
+      <p>After large earthquakes the whole Earth rings like a bell. I measure the eigenfrequencies, Q-factors and structure coefficients of Earth's normal modes, which carry information about the planet's deep interior.</p>
     </article>
     <article>
       <h3>Gravitational waves &amp; planets</h3>
-      <p>Following the idea behind Joseph Weber's resonant-mass detectors, planets can act as natural gravitational-wave detectors. I model the response of the Earth and the Moon, whose very low seismic noise makes it a promising detector.</p>
+      <p>Planets can act as natural resonant gravitational-wave detectors. I model the seismic response of the Earth and the Moon to gravitational waves, both in theory and as a means of detection, within the LILA collaboration.</p>
     </article>
     <article>
       <h3>Machine learning in seismology</h3>
-      <p>Detecting and characterising small seismic events with limited labelled data, and making the decisions of deep neural networks interpretable.</p>
+      <p>Interpretable deep learning for detecting and characterising earthquakes and moonquakes from single-station waveforms, with limited labelled data.</p>
     </article>
     <article>
       <h3>Lunar seismology</h3>
-      <p>Deep moonquakes, their tidal periodicity and source regions ("nests"), and linking future lunar seismic data with the Apollo-era record.</p>
+      <p>Deep moonquakes, their source regions ("nests") and tidal triggering, using Apollo data and preparing for the Farside Seismic Suite.</p>
     </article>
   </div>
 </section>
@@ -75,33 +90,43 @@
   <h2>Projects</h2>
   <ul class="items">
     <li>
-      <h3>COST Action CA24101 – Testing Fundamental Physics with Seismology (FuSe)</h3>
-      <p>Connecting seismic signals with fundamental physics using big data, machine learning and AI. Next conference: June 2027, Wrocław, Poland.</p>
-      <p class="meta"><a href="https://fuse.uwr.edu.pl/index.html">Project website</a> · <a href="http://www.cost.eu/actions/CA24101">COST page</a></p>
-    </li>
-    <li>
-      <h3>GAMES – Gamma-ray Data in Astrophysics: Methods of Physics Education and Machine Learning</h3>
-      <p>Inquiry-based (ISLE) high-school activities using NASA Fermi-LAT gamma-ray data, analysed with the open-source tool easyFermi.</p>
-    </li>
-    <li>
-      <h3>PhD thesis (2025–2028): Planetary response to gravitational waves – applications to the Earth and the Moon</h3>
-      <p>PhD student: Béla Spitalier. Full planetary response to gravitational waves for a rotating, elliptical, anelastic Earth model, benchmarked against current instruments and planned detectors such as the Einstein Telescope and lunar detectors.</p>
+      <h3>LILA – Laser Interferometer Lunar Antenna</h3>
+      <p class="when">2024 – now · NASA-funded · Role: collaborator (named on the NASA proposal) · PI: Dr. Karan Jani</p>
+      <p>A lunar gravitational-wave observatory concept. Partners: Vanderbilt University and NASA JPL (USA), IPGP and APC, Université Paris Cité (France).</p>
     </li>
     <li>
       <h3>Farside Seismic Suite (FSS)</h3>
-      <p>A planned seismic station on the far side of the Moon, in the Schrödinger basin, carrying a Very Broad Band seismometer derived from InSight's SEIS and a short-period sensor.</p>
+      <p class="when">2024 – now · NASA Jet Propulsion Laboratory · Role: collaborator · PI: Dr. Mark Panning</p>
+      <p>A seismic station planned for the far side of the Moon, in the Schrödinger basin, with a Very Broad Band seismometer derived from InSight's SEIS and a short-period sensor.</p>
       <p class="meta"><a href="https://www.ipgp.fr/en/research/research-projects/far-side-seismic-suite/">Project page (IPGP)</a></p>
+    </li>
+    <li>
+      <h3>COST Action CA24101 – Testing Fundamental Physics with Seismology (FuSe)</h3>
+      <p class="when">2025 – now · Role: Working Group 2 co-lead (Planetary and Stellar Physics)</p>
+      <p>A European network connecting seismic signals with fundamental physics using big data, machine learning and AI. Next conference: June 2027, Wrocław, Poland.</p>
+      <p class="meta"><a href="https://fuse.uwr.edu.pl/index.html">Project website</a> · <a href="https://www.cost.eu/actions/CA24101">COST page</a></p>
+    </li>
+    <li>
+      <h3>GAMES – Gamma-ray Data in Astrophysics: Methods of Physics Education and Machine Learning</h3>
+      <p class="when">2026 – now · University of Osijek · Role: co-investigator · PI: Dr. Danijela Dodlek</p>
+      <p>Inquiry-based (ISLE) high-school activities using NASA Fermi-LAT gamma-ray data, analysed with the open-source tool easyFermi.</p>
+    </li>
+    <li class="past">
+      <h3>ERC-MONIFAULT – Monitoring real faults towards their critical state</h3>
+      <p class="when">2019 – 2023 · European Research Council (H2020) · Role: collaborator · PI: Dr. Piero Poli</p>
+      <p class="meta"><a href="https://doi.org/10.3030/802777">doi:10.3030/802777</a></p>
     </li>
   </ul>
 </section>
 
 <section id="publications">
   <h2>Publications</h2>
+  <p class="lead">13 peer-reviewed journal articles, 7 as first author.</p>
   <ol class="pubs" reversed>
-    <li>Panning, M. P., Lognonné, P., Creighton, T., Trippe, J., Quetschke, V., <b>Majstorović, J.</b>, Jani, K. (2026). Potential for lunar interior science by the gravitational-wave detector LILA. <i>Classical and Quantum Gravity</i>, 43, 127001. <a href="https://doi.org/10.1088/1361-6382/ae67ca">doi:10.1088/1361-6382/ae67ca</a></li>
+    <li>Panning, M. P., Lognonné, P., Creighton, T., Trippe, J., Quetschke, V., <b>Majstorović, J.</b>, Jani, K. (2026). Potential for lunar interior science by the gravitational-wave detector LILA. <i>Classical and Quantum Gravity</i>, 43(12), 127001. <a href="https://doi.org/10.1088/1361-6382/ae67ca">doi:10.1088/1361-6382/ae67ca</a></li>
     <li>Poli, P., <b>Majstorović, J.</b>, Mikesell, T. D. (2026). Atmospheric signals recorded by seismometers in the sub-seismic frequency band. <i>Seismica</i>, 5(1). <a href="https://doi.org/10.26443/seismica.v5i1.2015">doi:10.26443/seismica.v5i1.2015</a></li>
     <li>Spitalier, B., <b>Majstorović, J.</b>, Rosat, S. (2026). Earth's rotation perturbation by gravitational waves from compact binaries. <i>Physical Review D</i>, 113, 023015. <a href="https://doi.org/10.1103/lcp5-yvcz">doi:10.1103/lcp5-yvcz</a></li>
-    <li>Poli, P., <b>Majstorović, J.</b>, Mikesell, T. D., Lott, M. (2025). Towards unraveling sub-seismic frequency signals using stacked global broadband seismological data. <i>Geophysical Research Letters</i>. <a href="https://doi.org/10.1029/2024GL114211">doi:10.1029/2024GL114211</a></li>
+    <li>Poli, P., <b>Majstorović, J.</b>, Mikesell, T. D., Lott, M. (2025). Towards unraveling sub-seismic frequency signals using stacked global broadband seismological data. <i>Geophysical Research Letters</i>, 52(6), e2024GL114211. <a href="https://doi.org/10.1029/2024GL114211">doi:10.1029/2024GL114211</a></li>
     <li><b>Majstorović, J.</b>, Vidal, L., Lognonné, P. (2025). Modeling lunar response to gravitational waves using normal-mode approach and tidal forcing. <i>Physical Review D</i>, 111, 044061. <a href="https://doi.org/10.1103/PhysRevD.111.044061">doi:10.1103/PhysRevD.111.044061</a></li>
     <li><b>Majstorović, J.</b>, Lognonné, P., Kawamura, T., Panning, M. P. (2024). Predicting deep moonquake source regions using their temporal and spatial patterns and machine learning. <i>JGR: Machine Learning and Computation</i>, 1, e2023JH000117. <a href="https://doi.org/10.1029/2023JH000117">doi:10.1029/2023JH000117</a></li>
     <li>Branchesi, M., Falanga, M., Harms, J., Jani, K., Katsanevas, S., Lognonné, P., Badaracco, F., Cacciapuoti, L., Cappellaro, E., Dell'Agnello, S., de Raucourt, S., Frigeri, A., Giardini, D., Jennrich, O., Kawamura, T., Korol, V., Landrø, M., <b>Majstorović, J.</b>, Marmat, P., Mazzali, P., Muccino, M., Patat, F., Pian, E., Piran, T., Rosat, S., Rowan, S., Stähler, S., Tissino, J. (2023). Lunar gravitational-wave detection. <i>Space Science Reviews</i>, 219(8), 67. <a href="https://doi.org/10.1007/s11214-023-01015-4">doi:10.1007/s11214-023-01015-4</a></li>
@@ -112,22 +137,8 @@
     <li><b>Majstorović, J.</b>, Rosat, S., Lambotte, S., Rogister, Y. (2018). Testing performances of the optimal sequence estimation and autoregressive method in the frequency domain for estimating eigenfrequencies and zonal structure coefficients of low-frequency normal modes. <i>Geophysical Journal International</i>, 216(2), 1157–1176. <a href="https://doi.org/10.1093/gji/ggy483">doi:10.1093/gji/ggy483</a></li>
     <li><b>Majstorović, J.</b>, Belinić, T., Namjesnik, D., Dasović, I., Herak, M., Herak, D. (2017). Intrinsic and scattering attenuation of high-frequency S-waves in the central part of the External Dinarides. <i>Physics of the Earth and Planetary Interiors</i>, 270, 73–83. <a href="https://doi.org/10.1016/j.pepi.2017.06.005">doi:10.1016/j.pepi.2017.06.005</a></li>
   </ol>
-</section>
 
-<section id="talks">
-  <h2>Selected invited talks</h2>
-  <ul class="plain">
-    <li><span class="date">Feb 2025</span> Artificial Intelligence: foundations, trends and applications. Scuola Superiore di Studi Avanzati Sapienza, Rome, Italy. <i>Invited seminar.</i></li>
-    <li><span class="date">Jun 2024</span> Strain estimation due to the Moon's spheroidal motion induced by a gravitational wave (with L. Vidal, P. Lognonné). AOGS, Pyeongchang-gun. <i>Invited oral presentation.</i></li>
-    <li><span class="date">Mar 2024</span> Artificial Intelligence: foundations, trends and applications. Scuola Superiore di Studi Avanzati Sapienza, Rome, Italy. <i>Invited seminar.</i></li>
-    <li><span class="date">Sep 2021</span> Artificial intelligence applied to seismology. SEG-EAGE National Observatory student chapter &amp; Brazilian SEG Women's Network, online. <a href="https://www.youtube.com/watch?v=us6rrtemWBM">Video</a></li>
-    <li><span class="date">Mar 2021</span> Designing convolutional neural network pipeline for near-fault earthquake catalog extension using single-station waveforms (with S. Giffard-Roisin, P. Poli). ERC Tectonics seminar, online. <a href="https://www.youtube.com/watch?v=vAWNYQFckA8">Video</a></li>
-    <li><span class="date">Nov 2020</span> Extending near-fault earthquake catalog using convolutional neural network and single-station waveforms (with S. Giffard-Roisin, P. Poli). Journée utilisateurs GRICAD 2020, online. <a href="https://jug2020.sciencesconf.org/resource/page/id/1.html">Presentation</a></li>
-  </ul>
-</section>
-
-<section id="codes">
-  <h2>Codes</h2>
+  <h3 class="sub">Software</h3>
   <ul class="items">
     <li>
       <h3>CNN pipeline for near-fault earthquake catalog extension</h3>
@@ -142,47 +153,117 @@
   </ul>
 </section>
 
+<section id="talks">
+  <h2>Invited talks</h2>
+  <ul class="plain">
+    <li><span class="date">Dec 2026</span><span><i>The Moon as a resonant gravitational-wave detector: lunar transfer functions and their applications.</i> International LILA Meeting (Lunar Gravitational-Wave Workshop), University of Pisa &amp; INFN-Pisa, Italy</span></li>
+    <li><span class="date">Mar 2025</span><span><i>Lunar response to gravitational waves using normal-mode approach and tidal forcing.</i> Modes 2025, Oxford, UK</span></li>
+    <li><span class="date">Feb 2025</span><span><i>Application of AI in Geoscience (terrestrial and planetary seismology).</i> Scuola Superiore di Studi Avanzati Sapienza, Rome, Italy</span></li>
+    <li><span class="date">Oct 2024</span><span><i>Analytical modelling of the lunar response to GWs.</i> Laser Interferometer Lunar Antenna Meeting, Belle-Île-en-Mer, France</span></li>
+    <li><span class="date">Jun 2024</span><span><i>Strain estimation due to the Moon's spheroidal motion induced by a gravitational wave.</i> AOGS Annual Meeting, Pyeongchang, South Korea</span></li>
+    <li><span class="date">Jan 2024</span><span><i>Razvoj, primjena i interpretacija modela strojnog učenja na problem mjerenja seizmičnosti jednom mjernom postajom – primjer na Zemlji i Mjesecu.</i> Department of Geophysics, University of Zagreb, Croatia</span></li>
+    <li><span class="date">Nov 2023</span><span><i>Predicting deep moonquake source regions using their temporal and spatial patterns and machine learning (FSS mission).</i> Journées InSight France, Lyon, France</span></li>
+    <li><span class="date">Mar 2023</span><span><i>Moon – past and future planetary explorations and more (seismology).</i> Ruđer Bošković Institute, Zagreb, Croatia</span></li>
+    <li><span class="date">Oct 2022</span><span><i>Gravitational wave response of the Moon.</i> ISSI Forum on "Lunar Gravitational-wave Detection", Bern, Switzerland</span></li>
+    <li><span class="date">Nov 2021</span><span><i>Tackling earthquake detection problem using 1D convolutional neural networks.</i> 5èmes Rencontres Scientifiques et Techniques Résif, Obernai, France</span></li>
+    <li><span class="date">Sep 2021</span><span><i>Artificial intelligence applied to seismology.</i> SEG-EAGE National Observatory student chapter with the Brazilian chapter of the SEG Women's Network, online · <a href="https://www.youtube.com/watch?v=us6rrtemWBM">video</a></span></li>
+    <li><span class="date">Mar 2021</span><span><i>Designing convolutional neural network pipeline for near-fault earthquake catalog extension using single-station waveforms.</i> ERC Tectonics seminar, online · <a href="https://www.youtube.com/watch?v=vAWNYQFckA8">video</a></span></li>
+    <li><span class="date">Nov 2020</span><span><i>Extending near fault earthquake catalog using convolutional neural network and single-station waveforms.</i> Journée utilisateurs GRICAD 2020, online · <a href="https://jug2020.sciencesconf.org/resource/page/id/1.html">presentation</a></span></li>
+  </ul>
+  <p class="note">Conference contributions are listed in the <a href="CV_Majstorovic_122026.pdf">full CV</a>.</p>
+</section>
+
 <section id="teaching">
   <h2>Teaching</h2>
   <ul class="items">
     <li>
-      <h3>Linux for Physicists <span class="hr">(Linux za fizičare)</span></h3>
-      <p>Command line and scripting for scientific computing, ending in a student project.</p>
-      <p class="meta"><a href="https://sites.google.com/view/lzf2026/about">Course website</a></p>
-    </li>
-    <li>
       <h3>Fundamentals of Artificial Intelligence <span class="hr">(Osnove umjetne inteligencije)</span></h3>
+      <p class="when">2025 – now · Graduate elective · 4 hrs/week · Department of Physics, University of Osijek</p>
       <p>Machine learning for physics and the natural sciences, from supervised learning through CNNs, RNNs and GNNs to unsupervised and generative models, using NumPy, TensorFlow and PyTorch.</p>
       <p class="meta"><a href="https://sites.google.com/view/oui2627/home">Course website</a></p>
     </li>
     <li>
       <h3>Technical Physics <span class="hr">(Tehnička fizika)</span></h3>
-      <p>Coming soon.</p>
+      <p class="when">2025 – now · Undergraduate, compulsory · 5 hrs/week · Faculty of Food Technology, University of Osijek</p>
+    </li>
+    <li>
+      <h3>Linux for Physics <span class="hr">(Linux za fizičare)</span></h3>
+      <p class="when">2025 – now · Undergraduate elective · 2 hrs/week · Department of Physics, University of Osijek</p>
+      <p>Command line and scripting for scientific computing, ending in a student project.</p>
+      <p class="meta"><a href="https://sites.google.com/view/lzf2026/about">Course website</a></p>
+    </li>
+    <li>
+      <h3>Guest lecture: Artificial Intelligence – foundations, trends and applications</h3>
+      <p class="when">2024 · Scuola Superiore di Studi Avanzati Sapienza, Rome, Italy</p>
     </li>
   </ul>
+</section>
+
+<section id="supervision">
+  <h2>Supervision</h2>
+  <h3 class="sub">PhD co-supervision</h3>
+  <ul class="plain">
+    <li><span class="date">2025 – 2028</span><span><b class="name">Béla Spitalier</b>, University of Strasbourg / IPGP Paris. <i>Planetary response to gravitational waves: applications to the Earth and the Moon.</i> Supervisor: Dr. Séverine Rosat (CNRS, Strasbourg)</span></li>
+  </ul>
+  <h3 class="sub">Master &amp; bachelor theses (co-supervision)</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Year</th><th>Student</th><th>Level</th><th>Topic</th></tr></thead>
+    <tbody>
+      <tr><td>2026</td><td>Filip Šipoš</td><td>Master</td><td>Machine learning–based prediction of antioxidant activity from chemical structure</td></tr>
+      <tr><td>2025</td><td>Camille Zazempa</td><td>Bachelor</td><td>Spectral analysis of deep moonquakes</td></tr>
+      <tr><td>2025</td><td>Dingyan Li</td><td>Master</td><td>Developing a classification framework for deep moonquakes in the Farside Seismic Suite</td></tr>
+      <tr><td>2025</td><td>Yanyu Zhang</td><td>Master</td><td>Statistical analyses of seismic signals observed on the Moon with Apollo seismometer</td></tr>
+      <tr><td>2025</td><td>Léo Buron</td><td>Bachelor</td><td>Simulating deep moonquakes</td></tr>
+      <tr><td>2024</td><td>Léo Mallet</td><td>Master</td><td>Lunar seismic attenuation</td></tr>
+      <tr><td>2024</td><td>Roman Khodalitsky</td><td>Bachelor</td><td>Statistical study of seismic noise and signals on the Moon</td></tr>
+      <tr><td>2024</td><td>Béla Spitalier</td><td>Master</td><td>Earth's rotation perturbation induced by a gravitational wave</td></tr>
+      <tr><td>2023</td><td>Hugo Chevallier</td><td>Master</td><td>Analysis of the deep mantle attenuation of the Moon using deep moonquakes recorded by Apollo</td></tr>
+      <tr><td>2021</td><td>Andri Khimich</td><td>Master</td><td>Deep learning application to earthquake detection and characterization</td></tr>
+      <tr><td>2020</td><td>Bhutwala Raj</td><td>Master</td><td>Systematic exploration of a seismic database to detect local earthquakes using deep learning (Annecy)</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section id="service">
+  <h2>Service</h2>
+  <ul class="plain">
+    <li><span class="date">2025 – now</span><span><b class="name">Working Group 2 co-lead</b> (Planetary and Stellar Physics), COST Action CA24101 – FuSe. Coordinating WG activities, organising scientific meetings and sessions, fostering interdisciplinary collaboration and contributing to the strategic development of the Action.</span></li>
+    <li><span class="date">2026</span><span><b class="name">Co-organiser</b>, FuSe 2026 – 1st Annual Meeting, Corfu Summer Institute, Greece, and FuSe School 2026, Tihany, Hungary</span></li>
+    <li><span class="date">2026</span><span><b class="name">STSM host</b>, COST Action FuSe: Panagiotis Stavros (University of Thessaly, Greece), <i>Lunar response to gravitational waves as indicator of modifications on gravity theories</i>, University of Osijek, September 2026</span></li>
+  </ul>
+  <h3 class="sub">Reviewer for</h3>
+  <p class="journals"><i>Physical Review D</i> · <i>Seismological Research Letters</i> · <i>Geophysical Journal International</i> · <i>JGR: Planets</i> · <i>Discover Artificial Intelligence</i> · <i>Discover Geoscience</i></p>
 </section>
 
 <section id="cv">
   <h2>CV</h2>
   <h3 class="sub">Employment</h3>
   <ul class="plain">
-    <li><span class="date">2025 – now</span> Assistant Professor, Department of Physics, Josip Juraj Strossmayer University of Osijek, Croatia</li>
-    <li><span class="date">2023 – 2025</span> Postdoctoral research fellow, Institut de Physique du Globe de Paris, University of Paris, France. Planetary and Space Science team; InSight SNO; Farside Seismic Suite</li>
-    <li><span class="date">2019 – 2022</span> Postdoctoral research fellow, Institut des sciences de la Terre (ISTerre), University of Grenoble, France. ERC project MONIFAULT – Monitoring real faults towards their critical state</li>
+    <li><span class="date">2025 – now</span><span>Assistant Professor, Department of Physics, Josip Juraj Strossmayer University of Osijek, Croatia</span></li>
+    <li><span class="date">2023 – 2025</span><span>Postdoctoral research fellow, Institut de Physique du Globe de Paris, University of Paris, France. Planetary and Space Science team, InSight SNO, FSS. With Prof. Philippe Lognonné</span></li>
+    <li><span class="date">2019 – 2022</span><span>Postdoctoral research fellow, Institut des sciences de la Terre, University of Grenoble, France. ERC-MONIFAULT. With Dr. Piero Poli</span></li>
   </ul>
   <h3 class="sub">Education</h3>
   <ul class="plain">
-    <li><span class="date">2016 – 2019</span> PhD, Institut de Physique du Globe de Strasbourg, University of Strasbourg, France. Thesis: <a href="https://theses.hal.science/tel-02946558/file/Majstorovic_Josipa_2019_ED413.pdf"><i>Influence of Gravitational Waves on Earth Normal Modes</i></a>. Supervisors: Séverine Rosat, Yves Rogister</li>
-    <li><span class="date">2013 – 2016</span> MSc in Physics – Geophysics, University of Zagreb, Croatia. Thesis: <a href="https://zir.nsk.hr/islandora/object/pmf:315"><i>Autoregressive determination of the complex frequencies of the Earth's normal modes</i></a>. Supervisors: Séverine Rosat, Davorka Herak</li>
-    <li><span class="date">2010 – 2013</span> BSc in Geophysics, University of Zagreb, Croatia</li>
+    <li><span class="date">2016 – 2019</span><span>PhD, Institut de Physique du Globe de Strasbourg, University of Strasbourg, France. Thesis: <a href="https://theses.hal.science/tel-02946558/file/Majstorovic_Josipa_2019_ED413.pdf"><i>Influence of Gravitational Waves on Earth Normal Modes</i></a>. Supervisors: Dr. Séverine Rosat, Dr. Yves Rogister</span></li>
+    <li><span class="date">2013 – 2016</span><span>MSc in Physics &amp; Geophysics, University of Zagreb, Croatia. Thesis: <a href="https://zir.nsk.hr/islandora/object/pmf:315"><i>Autoregressive determination of the complex frequencies of the Earth's normal modes</i></a>. Supervisors: Dr. Séverine Rosat, Prof. Davorka Herak</span></li>
+    <li><span class="date">2010 – 2013</span><span>BSc in Geophysics, University of Zagreb, Croatia</span></li>
   </ul>
-  <p><a class="button" href="https://drive.google.com/file/d/16mtz1AmmGbtyzK0r2lg5djMf1DPNPKvr/view?usp=share_link">Download full CV (PDF)</a></p>
+  <h3 class="sub">Awards &amp; grants</h3>
+  <ul class="plain">
+    <li><span class="date">2026</span><span><b class="name">LILA – Katsanevas Award to Early Career Scientist</b>, for research on lunar gravitational-wave science. International LILA Meeting, Pisa, Italy (3 December 2026)</span></li>
+    <li><span class="date">2026</span><span>Short-Term Scientific Mission grant, COST Action CA24101 FuSe: <i>Detectability of compact dark matter objects using global geophysical arrays</i>. Department of Geoscience, Padova, Italy</span></li>
+    <li><span class="date">2015</span><span>Rector's Award, University of Zagreb, with Tena Belinić and Dalija Namjesnik: <i>Separation of intrinsic and scattering seismic wave attenuation in central part of the External Dinarides using the Multiple Lapse Time Window Analysis method</i>. Advisor: Prof. Davorka Herak</span></li>
+  </ul>
+  <p><a class="button" href="CV_Majstorovic_122026.pdf">download full CV (PDF)</a></p>
 </section>
 
 </main>
 
 <footer>
-  <p>© 2026 Josipa Majstorović</p>
+  <p>© 2026 Josipa Majstorović · Department of Physics, University of Osijek, Trg Ljudevita Gaja 6, 31000 Osijek, Croatia</p>
 </footer>
 
 </body>
