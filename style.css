@@ -123,7 +123,7 @@ figcaption { font-size: .85rem; color: var(--muted); }
 
 /* ---------- publications ---------- */
 /* numbering counts down from the total: when adding a paper, raise 14 to (number of papers + 1) */
-.pubs { padding-left: 2.6rem; margin: 0; counter-reset: pub 14; }
+.pubs { padding-left: 2.6rem; margin: 0; counter-reset: pub 15; }
 .pubs li { margin-bottom: 1rem; padding-left: .4rem; counter-increment: pub -1; }
 .pubs li::marker { color: var(--orange); font: .9rem var(--mono); content: "[" counter(pub) "] "; }
 .pubs a { font: .85rem var(--mono); }
